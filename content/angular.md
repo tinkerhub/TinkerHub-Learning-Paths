@@ -70,7 +70,7 @@ Angular is an open-source web development framework that is used to create dynam
 **Tutorials** 💡
 
 * [W3Schools Angular Tutorial](https://www.w3schools.com/angular/)
-* [Better way to learn Angular](https://thinkster.io/tutorials/learn-angular-2) 
+* [Angular Interview Preparation Path: 7/14/30-Day Study Plan](https://frontendatlas.com/guides/framework-prep/angular-prep-path)
 * [Angular Docs](https://angular.io/docs)
 
 **Blogs** 📝 
